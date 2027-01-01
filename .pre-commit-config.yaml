@@ -31,7 +31,7 @@ repos:
 
   # Terraform Checks
   - repo: https://github.com/antonbabenko/pre-commit-terraform
-    rev: v1.109.5 # Get the latest from: https://github.com/antonbabenko/pre-commit-terraform/releases
+    rev: v1.110.0 # Get the latest from: https://github.com/antonbabenko/pre-commit-terraform/releases
     hooks:
       - id: terraform_fmt
         args:
@@ -55,7 +55,7 @@ repos:
       - id: check-github-workflows
 
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
 
